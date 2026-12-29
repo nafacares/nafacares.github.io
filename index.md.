@@ -1,0 +1,26 @@
+# Nafacares EMR Backup
+
+## About the application
+
+Nafacares EMR Backup is a private administrative application operated by Nafacares Homecare Service.
+
+Its purpose is to securely transfer encrypted electronic medical record system backups to an authorised Google Drive account for disaster recovery and business continuity.
+
+The application is intended exclusively for authorised administrators and is not available for public registration.
+
+## Data security
+
+- Backup files are encrypted before transmission.
+- Access is restricted to authorised personnel.
+- Google Drive access is used for backup storage and integrity verification.
+- No patient records are published on this website.
+
+## Policies
+
+- [Privacy Policy](privacy.html)
+- [Terms of Service](terms.html)
+
+## Contact
+
+Nafacares Homecare Service
+Email: nafacares@gmail.com
